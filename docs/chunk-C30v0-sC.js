@@ -1,3 +1,0 @@
-import{Sn as vs}from"./main.js";var p=(t,r,n)=>{let e=t==null?0:t.toString().length,o=c(e,r);if(n===void 0)return o;try{return n(e,r)}catch(i){return vs("[ion-input] - Exception in provided `counterFormatter`:",i),o}};var c=(t,r)=>`${t} / ${r}`;export{p as t};
-//# debugId=158242e6-52ba-5dc8-af51-7113e7f6fa2e
-//# sourceMappingURL=chunk-C30v0-sC.js.map

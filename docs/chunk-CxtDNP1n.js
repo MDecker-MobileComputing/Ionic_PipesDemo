@@ -1,3 +1,0 @@
-import{dn as Cn,gn as Lt,vn as _s}from"./main.js";var r=()=>`:host{scroll-snap-align:center;scroll-snap-stop:always;-ms-flex-negative:0;flex-shrink:0;width:100%;min-height:1px;overflow-y:scroll;scrollbar-width:none;-ms-overflow-style:none;}:host::-webkit-scrollbar{display:none}`;var n=class{constructor(o){new.target===n&&_s(this,o)}render(){return Lt(Cn,{key:`59255f57a34e498daf3adc11585018a9d25607d5`},Lt(`slot`,{key:`96b47a077af8434a6debc37330529db1f8b6add8`}))}};n.style=r();export{n as ion_segment_content};
-//# debugId=7ac09600-26c9-553b-9f91-20e70e457a01
-//# sourceMappingURL=chunk-CxtDNP1n.js.map

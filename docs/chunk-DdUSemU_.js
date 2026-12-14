@@ -1,0 +1,3 @@
+import{a as h,i as f,r as d}from"./chunk-YlLevDBx.js";import{a as I,gn as St}from"./main.js";var S=(u,h$1,p)=>{let e,r,s=(t,n,c)=>{if(typeof document>`u`)return;let o=document.elementFromPoint(t,n);if(!o||!p(o)||o.disabled){i();return}o!==e&&(i(),v(o,c))},v=(t,n)=>{e=t,r||(r=e);let c=e;St(()=>c.classList.add(`ion-activated`)),n(u)},i=(t=!1)=>{if(!e)return;let n=e;St(()=>n.classList.remove(`ion-activated`)),t&&r!==e&&e.click(),e=void 0};return I({el:h$1,gestureName:`buttonActiveDrag`,threshold:0,onStart:t=>s(t.currentX,t.currentY,f),onMove:t=>s(t.currentX,t.currentY,h),onEnd:()=>{i(!0),d(u),r=void 0}})};export{S as t};
+//# debugId=0f1e57b7-7f77-52c8-a9fa-d22d815f444a
+//# sourceMappingURL=chunk-DdUSemU_.js.map

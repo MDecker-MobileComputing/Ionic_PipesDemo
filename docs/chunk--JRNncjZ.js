@@ -1,3 +1,0 @@
-import{It as z,dn as Cn,gn as Lt,i as l,vn as _s}from"./main.js";var n=()=>`:host(.ion-color){color:var(--ion-color-base)}`;var a=class{constructor(o){new.target===a&&_s(this,o)}render(){let o=z(this);return Lt(Cn,{key:`54fc089c6b77f7c4a8e0c4441d06507e7a0489c4`,class:l(this.color,{[o]:!0})},Lt(`slot`,{key:`308480aa067e52eb4bf7dc619fb7e3b89fcdb62b`}))}};a.style=n();export{a as ion_text};
-//# debugId=f4d5359d-21f4-5782-881f-319ac72691f4
-//# sourceMappingURL=chunk--JRNncjZ.js.map

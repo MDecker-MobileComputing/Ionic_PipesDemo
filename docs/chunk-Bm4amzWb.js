@@ -1,3 +1,0 @@
-import{Tn as n,Wt as F,a as I}from"./main.js";var A=(o,g,X,f,w)=>{let c=o.ownerDocument.defaultView,n$1=n(o),v=t=>{let{startX:e}=t;return n$1?e>=c.innerWidth-50:e<=50},l=t=>n$1?-t.deltaX:t.deltaX,y=t=>n$1?-t.velocityX:t.velocityX;return I({el:o,gestureName:`goback-swipe`,gesturePriority:101,threshold:10,canStart:t=>(n$1=n(o),v(t)&&g()),onStart:X,onMove:t=>{f(l(t)/c.innerWidth)},onEnd:t=>{let s=l(t),e=c.innerWidth,r=s/e,i=y(t),D=e/2,u=i>=0&&(i>.2||s>D),d=(u?1-r:r)*e,m=0;if(d>5){let M=d/Math.abs(i);m=Math.min(M,540)}w(u,r<=0?.01:F(0,r,.9999),m)}})};export{A as createSwipeBackGesture};
-//# debugId=79d3a17f-55fe-5d82-ae7d-e2cd847b5e58
-//# sourceMappingURL=chunk-Bm4amzWb.js.map
