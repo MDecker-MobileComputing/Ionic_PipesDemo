@@ -1,0 +1,3 @@
+import{At as ne,Mt as te,gn as Lt}from"./main.js";var i=(o,t,n)=>{let r=o.shadowRoot?o:o.querySelector(`.ion-overlay-wrapper`);if(!r)return;let s=t.relatedTarget,c=s!==null&&s!==o&&(o.contains(s)||o.shadowRoot?.contains(s)===!0);(n===`start`?!c:c)?te(r,o):ne(r,o)};var F=({overlay:o,edge:t})=>Lt(`div`,{class:`ion-overlay-focus-boundary`,tabIndex:0,"aria-hidden":`true`,onFocus:n=>i(o,n,t)});export{F as t};
+//# debugId=8bdcd554-ed54-52cf-aec9-26b0f3eac4e7
+//# sourceMappingURL=chunk-oKxW9nZV.js.map

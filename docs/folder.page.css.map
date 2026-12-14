@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/folder/folder.page.scss"],
+  "sourcesContent": ["ion-menu-button {\n  color: var(--ion-color-primary);\n}\n\n#container {\n  text-align: center;\n  position: absolute;\n  left: 0;\n  right: 0;\n  top: 50%;\n  transform: translateY(-50%);\n}\n\n#container strong {\n  font-size: 20px;\n  line-height: 26px;\n}\n\n#container p {\n  font-size: 16px;\n  line-height: 22px;\n  color: #8c8c8c;\n  margin: 0;\n}\n\n#container a {\n  text-decoration: none;\n}"],
+  "mappings": "AAAA,gBACE,MAAA,IAAA,qBAGF,CAAA,UACE,WAAA,OACA,SAAA,SACA,KAAA,EACA,MAAA,EACA,IAAA,IACA,UAAA,WAAA,MAGF,CATA,UASA,OACE,UAAA,KACA,YAAA,KAGF,CAdA,UAcA,EACE,UAAA,KACA,YAAA,KACA,MAAA,QArBF,OAsBE,EAGF,CArBA,UAqBA,EACE,gBAAA",
+  "names": []
+}

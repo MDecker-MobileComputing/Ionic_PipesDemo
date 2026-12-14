@@ -1,6 +1,6 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title>Promise-Objekt mit Pipe auflösen</ion-title>
+    <ion-title>Eigene Pipe ohne Argumente</ion-title>
     <ion-buttons slot="start">
       <ion-menu-button></ion-menu-button>
     </ion-buttons>
@@ -13,15 +13,22 @@
 
     <ion-item>
       <ion-label>
-        <h1>Promise ohne Pipe</h1>
-        <h2>{{ temperaturPromise }} Grad</h2>
+        <h1>Satz ohne Pipe</h1>
+        <h2>{{ einSatz }}</h2>
       </ion-label>
     </ion-item>
 
     <ion-item>
       <ion-label>
-        <h1>Promise durch Pipe <i>async</i></h1>
-        <h2>{{ temperaturPromise | async }} Grad</h2>
+        <h1>Satz durch Pipe <i>stringMitLaenge</i></h1>
+        <h2>{{ einSatz | stringMitLaenge }}</h2>
+      </ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>
+        <h1>Satz durch Pipe <i>stringMitLaenge</i> und dann durch <i>uppercase</i></h1>
+        <h2>{{ einSatz | stringMitLaenge | uppercase }}</h2>
       </ion-label>
     </ion-item>
 

@@ -2,18 +2,20 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 
-import { IonicModule } from '@ionic/angular';
+import { IonicModule } from '@ionic/angular/lazy';
 
 import { Seite5PageRoutingModule } from './seite5-routing.module';
 
 import { Seite5Page } from './seite5.page';
+import { StringMitLaengePipePipe } from '../string-mit-laenge-pipe';
 
 @NgModule({
   imports: [
     CommonModule,
     FormsModule,
     IonicModule,
-    Seite5PageRoutingModule
+    Seite5PageRoutingModule,
+    StringMitLaengePipePipe
   ],
   declarations: [Seite5Page]
 })
